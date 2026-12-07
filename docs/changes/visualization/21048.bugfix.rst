@@ -1,0 +1,2 @@
+WCSAxes now prefers tick labels on perpendicular sides when two coordinates
+can both be labeled that way on a standard rectangular frame.
